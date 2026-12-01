@@ -3,3 +3,4 @@
 // This allows the compiler to recognize 'models' as a module containing 'note'.
 
 pub mod note;
+pub mod user;
